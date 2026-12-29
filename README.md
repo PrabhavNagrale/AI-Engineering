@@ -20,9 +20,10 @@ Public log, started 28 Dec 2026. One commit a day minimum.
 
 ## Log
 
-| Day | Date | What I built | DSA |
-|-----|------|--------------|-----|
-| 1 | 28 Dec 2026 | Python drills + checklist scorer | Contains Duplicate |
+| Day | Date | AI / Built | DSA | Notes |
+|-----|------|------------|-----|-------|
+| 1 | 28 Dec 2026 | Python drills, checklist scorer | Contains Duplicate | First push |
+| 2 | 29 Dec 2026 | Strings/dict drills, WhatsApp analyser v0 | Valid Anagram + re-solve Contains Duplicate | Shrunk day, still done |
 
 ## Rules I set for myself
 
