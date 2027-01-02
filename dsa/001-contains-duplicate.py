@@ -1,3 +1,5 @@
+from typing import List
+
 # Pattern: hashing
 # Idea: set remembers seen numbers
 # Time: O(n)  Space: O(n)
